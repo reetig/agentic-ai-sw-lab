@@ -1,0 +1,2 @@
+INPUT: what is the weather in nagpur | TOOL: weather | ARGUMENT: Nagpur | OUTPUT: No data for 'Nagpur'
+INPUT: what is the weather in mumbai | TOOL: weather | ARGUMENT: Mumbai | OUTPUT: 28°C, Humid, Partly Cloudy
